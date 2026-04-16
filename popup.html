@@ -1,0 +1,94 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      body {
+        width: 230px;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background: #111;
+        color: white;
+        padding-bottom: 12px;
+      }
+      .toggle-switch {
+        position: relative;
+        display: inline-block;
+        width: 60px;
+        height: 30px;
+        margin-top: 12px;
+      }
+      .toggle-switch input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+      }
+      .slider {
+        position: absolute;
+        cursor: pointer;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background-color: #d50000;
+        border-radius: 30px;
+        transition: background-color 0.3s;
+      }
+      .slider:before {
+        position: absolute;
+        content: "";
+        height: 22px;
+        width: 22px;
+        left: 4px;
+        bottom: 4px;
+        background-color: white;
+        border-radius: 50%;
+        transition: transform 0.3s;
+      }
+      input:checked + .slider {
+        background-color: #00c853;
+      }
+      input:checked + .slider:before {
+        transform: translateX(30px);
+      }
+      #siteToggle {
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+        border: none;
+        cursor: pointer;
+        border-radius: 4px;
+        font-size: 14px;
+        font-weight: bold;
+        background: #333;
+        color: #ccc;
+      }
+      #siteToggle:hover {
+        background: #444;
+      }
+      #counter {
+        margin-top: 12px;
+        font-size: 13px;
+        color: #aaa;
+      }
+      #status {
+        font-size: 12px;
+        height: 16px;
+        margin-top: 6px;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+      #status.show {
+        opacity: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>U-DirtyBit</h3>
+    <label class="toggle-switch">
+      <input type="checkbox" id="toggle">
+      <span class="slider"></span>
+    </label>
+    <button id="siteToggle"></button>
+    <div id="counter"></div>
+    <div id="status"></div>
+
+    <script src="dist/popup.js"></script>
+  </body>
+</html>

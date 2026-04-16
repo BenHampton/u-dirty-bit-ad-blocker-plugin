@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+
+# Extension packages (generated for store submission)
+*.zip
+*.crx
+*.xpi
+
+# Environment & secrets
+.env
+.env.*
+*.local
+
+# VS Code local overrides (keep settings.json, ignore local overrides)
+.vscode/settings.local.json
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Claude workspace
+.claude/
